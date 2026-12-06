@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm [Silentguydev] 👋
 
 I'm an aspiring **Python Programmer & Data Analyst** focused on turning raw data into clear insights and building practical automation scripts. Currently building real-world projects and seeking **remote entry-level opportunities** in data analytics, QA automation, or Python development.
 
